@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#7c3aed" />
+<title>Universo BTS — Acessível</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="icon" href="assets/img/bts-heart.svg" type="image/svg+xml" />
+
+</head>
+<body>
+<header class="site-header" role="banner">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/bts-heart.svg" alt="" width="34" height="34" aria-hidden="true" />
+      <span aria-label="Universo BTS">Universo BTS</span>
+    </a>
+    <button id="menuBtn" class="menu-btn" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+      <span class="menu-btn__bar" aria-hidden="true"></span>
+      <span class="menu-btn__bar" aria-hidden="true"></span>
+      <span class="menu-btn__bar" aria-hidden="true"></span>
+    </button>
+    <nav id="menu" class="nav" role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <button id="reduceMotionBtn" class="icon-btn" aria-pressed="false" aria-label="Alternar animações">🌀</button>
+      <button id="themeBtn" class="icon-btn" aria-pressed="false" aria-label="Alternar tema">🌗</button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" class="container" tabindex="-1">
+  <h1>Declaração de Acessibilidade</h1>
+  <p>Nos comprometemos a tornar este site utilizável por todas as pessoas, buscando atender às
+  Diretrizes de Acessibilidade para Conteúdo da Web (WCAG) 2.2 nível AA.</p>
+
+  <h2>O que implementamos</h2>
+  <ul>
+    <li>Links para pular para o conteúdo principal.</li>
+    <li>Estrutura semântica e hierarquia de títulos lógica.</li>
+    <li>Contraste adequado, foco visível e navegação por teclado.</li>
+    <li>Compatibilidade com leitores de tela e redução de movimento.</li>
+  </ul>
+
+  <h2>Entre em contato</h2>
+  <p>Encontrou alguma barreira? <a href="contato.html">Fale conosco</a> e vamos melhorar.</p>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container foot-grid">
+    <section aria-labelledby="tit-news">
+      <h2 id="tit-news">Novidades</h2>
+      <p>Fique de olho para atualizações, lançamentos e eventos dos ARMYs.</p>
+    </section>
+    <section aria-labelledby="tit-links">
+      <h2 id="tit-links">Links úteis</h2>
+      <ul class="clean">
+        <li><a href="sobre.html">História e Membros</a></li>
+        <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="container foot-legal">
+    <p>Feito com 💜 para ARMYs. Este é um site de fã, sem afiliação oficial.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#7c3aed" />
+<title>Universo BTS — Acessível</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="icon" href="assets/img/bts-heart.svg" type="image/svg+xml" />
+
+</head>
+<body>
+<header class="site-header" role="banner">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/bts-heart.svg" alt="" width="34" height="34" aria-hidden="true" />
+      <span aria-label="Universo BTS">Universo BTS</span>
+    </a>
+    <button id="menuBtn" class="menu-btn" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+      <span class="menu-btn__bar" aria-hidden="true"></span>
+      <span class="menu-btn__bar" aria-hidden="true"></span>
+      <span class="menu-btn__bar" aria-hidden="true"></span>
+    </button>
+    <nav id="menu" class="nav" role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="controls">
+      <button id="reduceMotionBtn" class="icon-btn" aria-pressed="false" aria-label="Alternar animações">🌀</button>
+      <button id="themeBtn" class="icon-btn" aria-pressed="false" aria-label="Alternar tema">🌗</button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo" class="container" tabindex="-1">
+  <section class="hero" aria-labelledby="tit-hero">
+    <div class="hero__copy">
+      <h1 id="tit-hero"><span class="grad">Bem-vinde ao Universo BTS</span></h1>
+      <p class="lead">Um site acessível, elegante e responsivo — inspirado no ARMY 💜. Explore história, membros e uma galeria estilosa.</p>
+      <p class="cta-row">
+        <a class="btn" href="sobre.html">Conheça o BTS</a>
+        <a class="btn btn--ghost" href="acessibilidade.html">Acessibilidade</a>
+      </p>
+      <ul class="badges" aria-label="Destaques de acessibilidade">
+        <li>Semântica HTML5</li>
+        <li>Foco visível</li>
+        <li>Redução de movimento</li>
+      </ul>
+    </div>
+    <figure class="hero__art">
+      <img src="assets/img/hero-bts.svg" width="620" height="380" alt="Ilustração roxa com formas lembrando um coração e ondas sonoras" />
+    </figure>
+  </section>
+
+  <section class="cards" aria-labelledby="tit-recursos">
+    <h2 id="tit-recursos">Recursos do site</h2>
+    <ul class="card-grid">
+      <li class="card">
+        <img src="assets/img/icon-access.svg" alt="" role="presentation" width="64" height="64" />
+        <h3>Acessível desde o início</h3>
+        <p>Componentes com contraste, rótulos e navegação por teclado.</p>
+      </li>
+      <li class="card">
+        <img src="assets/img/icon-rocket.svg" alt="" role="presentation" width="64" height="64" />
+        <h3>Elegante e rápido</h3>
+        <p>Layout leve com microanimações sutis e responsividade.</p>
+      </li>
+      <li class="card">
+        <img src="assets/img/icon-theme.svg" alt="" role="presentation" width="64" height="64" />
+        <h3>Tema claro/escuro</h3>
+        <p>Preferências salvas e respeitando <code>prefers-reduced-motion</code>.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="gallery" aria-labelledby="tit-galeria">
+    <h2 id="tit-galeria">Galeria simbólica</h2>
+    <ul class="grid-gallery">
+      <li>
+        <figure class="polaroid">
+          <img src="assets/img/card-1.svg" alt="Coração estilizado com notas musicais" width="320" height="220" />
+          <figcaption>Amor pelo ARMY</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="polaroid">
+          <img src="assets/img/card-2.svg" alt="Símbolos geométricos lembrando palco e luzes" width="320" height="220" />
+          <figcaption>Palco e energia</figcaption>
+        </figure>
+      </li>
+      <li>
+        <figure class="polaroid">
+          <img src="assets/img/card-3.svg" alt="Ilustração de ondas sonoras e estrelas" width="320" height="220" />
+          <figcaption>Som e estrelas</figcaption>
+        </figure>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer" role="contentinfo">
+  <div class="container foot-grid">
+    <section aria-labelledby="tit-news">
+      <h2 id="tit-news">Novidades</h2>
+      <p>Fique de olho para atualizações, lançamentos e eventos dos ARMYs.</p>
+    </section>
+    <section aria-labelledby="tit-links">
+      <h2 id="tit-links">Links úteis</h2>
+      <ul class="clean">
+        <li><a href="sobre.html">História e Membros</a></li>
+        <li><a href="acessibilidade.html">Acessibilidade</a></li>
+        <li><a href="contato.html">Fale conosco</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="container foot-legal">
+    <p>Feito com 💜 para ARMYs. Este é um site de fã, sem afiliação oficial.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
